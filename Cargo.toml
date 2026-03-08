@@ -1,0 +1,8 @@
+[package]
+name = "Tetris3D"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+brass_engine = "0.2.2"
+env_logger = "0.11"
